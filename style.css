@@ -1,0 +1,38 @@
+body{
+     min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+main{
+    background-color: antiquewhite;
+    width: 400px;
+    height: 700px;
+    text-align: center;
+
+    
+}
+
+h1{
+    background-color: azure;
+    display: inline-block;
+    padding: 20px;
+}
+
+h2{
+    background-color: rgb(172, 192, 255);
+    display:inline-block;
+    padding: 10px;
+}
+
+
+.hidden{
+    display: none;
+}
+
+.product{
+    padding: 10px;
+    gap: 5px;
+}
